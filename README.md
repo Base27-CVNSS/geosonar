@@ -61,3 +61,7 @@ Sóng âm dưới nước là hiện tượng vật lý; thủy âm học là ng
 Giữ [LICENSE](LICENSE), tác giả và mọi notebook/mã gốc bằng tiếng Anh để tránh phá vỡ API, tên biến, khóa YAML, biểu thức toán học hoặc tính khả kiểm chứng. **Phần tài liệu chính, báo cáo tiền khả thi và giao diện trang được viết bằng tiếng Việt**; chưa thể coi là dịch 100% mọi chú thích trong dữ liệu nhị phân, notebook hay ấn phẩm khoa học gốc. Không sử dụng danh tính tác giả gốc để ngụ ý họ bảo trợ GeoSonar.
 
 **Định hướng:** Thiết kế bộ thí điểm có nhóm đối chứng, bằng chứng định lượng, kiểm định độc lập và điều kiện dừng; chỉ chuyển sang thương mại sau khi đạt tiêu chí kỹ thuật và kinh tế được xác lập trước.
+
+## Chuyên đề 08 — Hàu bản địa Thạnh Hải
+
+[Đề cương nghiên cứu tiền khả thi thủy âm, IoUT, valvometry và GIS](docs/08-hau-ban-dia-thanh-hai.md). Ưu tiên định danh loài bản địa và kiểm chứng thực địa; chưa triển khai phần cứng.
