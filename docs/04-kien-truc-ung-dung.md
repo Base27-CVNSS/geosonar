@@ -66,3 +66,6 @@ PCM 4 kênh × 96.000 mẫu/giây × 24 bit = 9.216.000 bit/giây (9,216 Mbps) =
 5. Nghi ngờ nguy cơ bệnh (chỉ là hỗ trợ; cần xét nghiệm để chẩn đoán).
 
 **Không tuyên bố mô hình phát hiện chính xác mầm bệnh từ âm thanh khi chưa có thử nghiệm độc lập.**
+
+## 8. Phạm vi ba nhánh
+Kiến trúc trên chỉ áp dụng cho quan trắc. Can thiệp và chẩn đoán cần thiết kế và kiểm định riêng. Xem [phân loại](07-phan-loai-thuy-am.md).
