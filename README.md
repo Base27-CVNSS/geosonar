@@ -6,6 +6,10 @@ GeoSonar phát triển trên cơ sở bộ mã **eXperimental Audio–Video (XAV
 
 **Nguồn gốc:** [XAV-arrays](https://github.com/xaviermouy/XAV-arrays) · [Bài báo gốc DOI 10.1111/2041-210X.14095](https://doi.org/10.1111/2041-210X.14095) · [Dữ liệu OSF](https://osf.io/q8dz4) · [Giấy phép BSD-3-Clause](LICENSE).
 
+## Phân loại nền tảng
+
+Sóng âm dưới nước là hiện tượng vật lý; thủy âm học là ngành khoa học; sonar và PAM là phương pháp/hệ thống. Ba nhánh nghiên cứu thủy sản: **quan trắc, can thiệp, chẩn đoán**. XAV chỉ triển khai nhánh quan trắc. [Chuyên đề phân loại và giới hạn chứng cứ](docs/07-phan-loai-thuy-am.md).
+
 ## 1. GeoSonar làm được gì và chưa làm được gì?
 
 - **Có sẵn trong mã gốc:** ba cấu hình mảng ghi âm–hình ảnh (mảng lớn, mảng nhỏ, mảng di động); phát hiện sự kiện trên phổ âm; định vị nguồn âm 3D theo chênh lệch thời gian đến (TDOA); nghịch đảo tuyến tính hóa hoặc phi tuyến; tối ưu hình học lắp đặt hydrophone bằng simulated annealing; dữ liệu WAV và tệp cấu hình ví dụ.
