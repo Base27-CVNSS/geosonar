@@ -1,56 +1,59 @@
-# Identification of fish sounds in the wild using a set of portable audio-video arrays
+# GeoSonar — Nền tảng nghiên cứu thủy âm thông minh cho thủy sản (bản tiếng Việt)
 
-This repository is accompanying our paper in Methods in Ecology and Evolution. It contains all the necessary information to assemble, operate, deploy, and process data from three eXperimental Audio-Video (XAV) arrays used for identifying fish sounds in the wild. It also include code to optimize the hydrophone placement using simulated annealing.
+> **Trạng thái:** Nghiên cứu tiền khả thi / mã nguồn tham khảo, **chưa phải** thiết bị y tế thú y, hệ thống phát hiện dịch bệnh đã kiểm định hay giải pháp thương mại sẵn sàng sử dụng.
 
-**Main paper**:  
-[https://doi.org/10.1111/2041-210X.14095](https://doi.org/10.1111/2041-210X.14095)
+GeoSonar phát triển trên cơ sở bộ mã **eXperimental Audio–Video (XAV) arrays** của Xavier Mouy và cộng sự, được công bố trong *Methods in Ecology and Evolution*. Kho hiện giữ **nguyên mã nguồn, dữ liệu mẫu, notebook và tài liệu gốc** để bảo toàn tính tái lập; bổ sung hướng dẫn và định hướng nghiên cứu tiếng Việt.
 
-**Supporting information**:  
-[MEE3_14095_Supporting_Information.pdf](MEE3_14095_Supporting_Information.pdf)
+**Nguồn gốc:** [XAV-arrays](https://github.com/xaviermouy/XAV-arrays) · [Bài báo gốc DOI 10.1111/2041-210X.14095](https://doi.org/10.1111/2041-210X.14095) · [Dữ liệu OSF](https://osf.io/q8dz4) · [Giấy phép BSD-3-Clause](LICENSE).
 
-**Accompanying videos**:  
-[https://www.youtube.com/watch?v=GFAzzoZWC1w&list=PLo2XLRb7oiFB6VV2xkzaiS_TIcYXoezNU](https://www.youtube.com/watch?v=GFAzzoZWC1w&list=PLo2XLRb7oiFB6VV2xkzaiS_TIcYXoezNU)
+## 1. GeoSonar làm được gì và chưa làm được gì?
 
-## Authors
-Xavier Mouy (1,2), Morgan Black (3), Kieran Cox (3), Jessica Qualley (3),Stan Dosso (1), and Francis Juanes (3)
+- **Có sẵn trong mã gốc:** ba cấu hình mảng ghi âm–hình ảnh (mảng lớn, mảng nhỏ, mảng di động); phát hiện sự kiện trên phổ âm; định vị nguồn âm 3D theo chênh lệch thời gian đến (TDOA); nghịch đảo tuyến tính hóa hoặc phi tuyến; tối ưu hình học lắp đặt hydrophone bằng simulated annealing; dữ liệu WAV và tệp cấu hình ví dụ.
+- **Được bài báo gốc kiểm chứng:** liên kết một số tiếng cá ghi ngoài tự nhiên với vị trí cá xuất hiện trong video; không nên suy rộng trực tiếp sang cá tra, tôm, bể RAS hoặc dự báo bệnh.
+- **Chưa có sẵn trong kho:** giao diện điều hành trang trại, tích hợp DO/pH/TAN, mô hình nhận diện tiếng ăn tôm hoặc cá tra đã hiệu chuẩn, API IoT sản xuất, cảm biến phần cứng mới, bộ cài một chạm, hay hệ thống cảnh báo bệnh được xác thực.
 
-1. School of Earth and Ocean Sciences, University of Victoria, 3800 Finnerty Road, Victoria, BC, V8P 5C2, Canada.
-2. Integrated Statistics, Inc., under contract to National Oceanic and Atmospheric Administration, National Marine Fisheries Service, Northeast Fisheries Science Center, 166 Water Street, Woods Hole, MA 02543, United States of America.
-3. Biology department, University of Victoria, 3800 Finnerty Road, Victoria, BC, V8P 5C2, Canada.
+## 2. Đọc bộ tài liệu nghiên cứu tiền khả thi
 
-## Abstract
-1. Associating fish sounds to specific species and behaviours is important for making passive acoustics a viable tool for monitoring fish. While recording fish sounds in tanks can sometimes be performed, many fish do not produce sounds in captivity. Consequently, there is a need to identify fish sounds *in situ* and characterise these sounds under a wide variety of behaviours and habitats.
-2. We designed three portable audio-video platforms capable of identifying species-specific fish sounds in the wild: a large array, a mini array, and a mobile array. The large and mini arrays are static autonomous platforms than can be deployed on the seafloor and record audio and video for one to two weeks. They use multichannel acoustic recorders and low-cost video cameras mounted on PVC frames. The mobile array also uses a multichannel acoustic recorder, but mounted on a remotely operated vehicle with built-in video, which allows remote control and real-time positioning in response to observed fish presence. For all arrays, fish sounds were localised in three dimensions and matched to the fish positions in the video data. We deployed these three platforms at four locations off British Columbia, Canada.
-3. The large array provided the best localisation accuracy and, with its larger footprint, was well suited to habitats with a flat seafloor. The mini and mobile arrays had lower localisation accuracy but were easier to deploy, and well suited to rough/uneven seafloors. Using these arrays, we identified, for the first time, sounds from quillback rockfish (*Sebastes maliger*), copper rockfish (*Sebastes caurinus*), and lingcod (*Ophiodon elongatus*). In addition to measuring temporal and spectral characteristics of sounds for each species, we estimated mean source levels for lingcod and quillback rockfish sounds (115.4 and 113.5 dB re 1 uPa, respectively) and maximum detection ranges at two sites (between 10.5 and 33 m).   
-4. All proposed array designs successfully identified fish sounds in the wild and were adapted to various budget, logistical, and habitat constraints. We include here building instructions and processing scripts to help users replicate this methodology, identify more fish sounds around the world, and make passive acoustics a more viable way to monitor fish.
+1. [Báo cáo tiền khả thi — mục tiêu, phương án và phân tích GAP](docs/01-bao-cao-tien-kha-thi.md).
+2. [Danh mục dự án nguồn mở và bằng chứng](docs/02-du-an-ma-nguon-mo.md).
+3. [Hướng dẫn DIY, thuật toán và tái lập XAV](docs/03-huong-dan-tai-lap.md).
+4. [Kiến trúc AIoT, ứng dụng cá tra, tôm, Aquaponics](docs/04-kien-truc-ung-dung.md).
+5. [Thí điểm, ngân sách, chỉ tiêu nghiệm thu và rủi ro](docs/05-thi-diem-kinh-phi.md).
+6. [Tài liệu tham khảo, thuật ngữ và mức độ xác minh](docs/06-tai-lieu-tham-khao.md).
+7. [Trang nghiên cứu tiếng Việt](index.html) — sử dụng được qua GitHub Pages sau khi kích hoạt xuất bản từ nhánh `main`, thư mục gốc.
 
-![Summary illustration](images/Comparison_Summary.png)
+## 3. Khởi đầu với dữ liệu thật
 
-## Assembly and deployment of the audio-video arrays
-Building instructions and suggested deployment procedures can be found in the [Supplementary Information](MEE3_14095_Supporting_Information.pdf) of the paper. Deployment log sheets and and check lists can be found in the logsheets folder [here](https://github.com/xaviermouy/XAV-arrays/tree/main/logsheets/).
+| Thành phần | Công dụng | Đường dẫn |
+| --- | --- | --- |
+| Notebook nghịch đảo tuyến tính | Ước lượng vị trí nguồn bằng mô hình tuyến tính hóa | [Mở](localization/Localization_linearized_inversion.ipynb) |
+| Notebook nghịch đảo phi tuyến | Tối ưu vị trí nguồn không tuyến tính | [Mở](localization/Localization_non-linear_inversion.ipynb) |
+| Notebook tối ưu đầu dò | Tối ưu bố trí hydrophone bằng simulated annealing | [Mở](localization/Optimization_of_hydrophone_placement.ipynb) |
+| Dữ liệu mảng lớn | WAV đa kênh, cấu hình ghi âm–định vị | [Mở](localization/large-array/) |
+| Dữ liệu mảng di động | WAV và cấu hình một cấu hình di động | [Mở](localization/mobile-array/) |
+| Nhật ký và checklist | Biểu mẫu hoạt động ngoài thực địa | [Mở](logsheets/) |
+| Hướng dẫn chế tạo gốc | Bản bổ sung khoa học, tiếng Anh | [Mở](MEE3_14095_Supporting_Information.pdf) |
 
-## Acoustic data
-Two small subsets of acoustic data from the large and mobile arrays are provided in this repository and used to demonstrate how the acoustic localization works (see section below). 
+**Cảnh báo tái lập:** `localization/batch_processing.py` của tác giả chứa đường dẫn tuyệt đối `C:\Users\xavier.mouy\...`. Cần sửa đường dẫn dữ liệu đầu vào/đầu ra khi chạy trên máy khác. Các notebook phụ thuộc môi trường Python và thư viện ngoài, ví dụ `ecosound`; chưa có tệp khóa phiên bản hoặc CI xác nhận một môi trường tái lập độc lập. Xem [hướng dẫn kiểm định](docs/03-huong-dan-tai-lap.md).
 
-* **Data subset from the large array**: [here](https://github.com/xaviermouy/XAV-arrays/tree/main/localization/large-array)
-* **Data subset from the mobile array**: [here](https://github.com/xaviermouy/XAV-arrays/tree/main/localization/mobile-array)
+## 4. Ưu tiên nghiên cứu thủy sản Việt Nam
 
-For access to the full dataset used in the paper, please see the OSF data repository [here](https://osf.io/q8dz4).
+| Đối tượng/hệ nuôi | Mục tiêu thí điểm khả thi | Lưu ý |
+| --- | --- | --- |
+| Tôm thẻ / tôm sú thâm canh | Nhận diện hoạt động ăn, hỗ trợ quyết định cho ăn | Phải phân biệt tiếng ăn với sục khí, máy cho ăn, loại thức ăn |
+| Cá tra ao thâm canh | Chỉ số bất thường hoạt động và hành vi theo thời gian | Không đồng nhất âm bất thường với bệnh cụ thể |
+| Cá nước ngọt trong RAS/Aquaponics | Theo dõi hành vi bổ sung thông tin DO, pH, nhiệt độ và tải lọc | Nhiễu bơm và phản xạ thành bể cần hiệu chuẩn |
+| Hệ quảng canh, sông, biển | Âm học sinh thái và định vị một số nguồn âm | Giá thành/công tác triển khai lớn, khó đối chứng |
 
-## Acoustic localization
-Acoustic localization is performed using either linearized inversion or fully non-linear inversion. We provide python code for both approaches. 
+## 5. Nguyên lý, quy chuẩn phân tích
 
-* **Linearized inversion**:
-    * Jupyter Notebook: [here](https://github.com/xaviermouy/XAV-arrays/blob/main/localization/Localization_linearized_inversion.ipynb)
-    * GoogleColab Notebook: *in the works*
-	
-* **Fully non-linear inversion**:
-    * Jupyter Notebook: [here](https://github.com/xaviermouy/XAV-arrays/blob/main/localization/Localization_non-linear_inversion.ipynb)
-    * GoogleColab Notebook: *in the works*
+- **PAM / giám sát âm học thụ động**: thu âm, không phát xung; khác với **sonar chủ động** (phát–thu) và **acoustic telemetry** (gắn thẻ phát).
+- **TDOA**: khi biết hình học đầu dò và vận tốc âm trong nước, dùng chênh lệch thời gian đến để giải vị trí 3D. Ở bể nhỏ, phản xạ nhiều đường tạo sai lệch lớn.
+- **Tốc độ âm**: thường lấy khoảng 1.500 m/s cho tính sơ bộ; phải đo/hiệu chỉnh theo điều kiện nước thực tế.
+- **Không ngầm suy diễn khả năng dự báo dịch bệnh** từ phép định vị hoặc phát hiện tiếng cá.
 
-## Simulated annealing for optimizing hydrophones placement
+## 6. Bản quyền và mức độ Việt hóa
 
-* Jupyter Notebook: [here](https://github.com/xaviermouy/XAV-arrays/blob/main/localization/Optimization_of_hydrophone_placement.ipynb) 
-* GoogleColab Notebook: *in the works*
+Giữ [LICENSE](LICENSE), tác giả và mọi notebook/mã gốc bằng tiếng Anh để tránh phá vỡ API, tên biến, khóa YAML, biểu thức toán học hoặc tính khả kiểm chứng. **Phần tài liệu chính, báo cáo tiền khả thi và giao diện trang được viết bằng tiếng Việt**; chưa thể coi là dịch 100% mọi chú thích trong dữ liệu nhị phân, notebook hay ấn phẩm khoa học gốc. Không sử dụng danh tính tác giả gốc để ngụ ý họ bảo trợ GeoSonar.
 
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/bJMbtHWPlEg/0.jpg)](http://www.youtube.com/watch?v=bJMbtHWPlEg)
+**Định hướng:** Thiết kế bộ thí điểm có nhóm đối chứng, bằng chứng định lượng, kiểm định độc lập và điều kiện dừng; chỉ chuyển sang thương mại sau khi đạt tiêu chí kỹ thuật và kinh tế được xác lập trước.
