@@ -48,3 +48,6 @@ Báo cáo nền do người dùng cung cấp còn nhắc tới NeXOS (Toma và c
 - Phân biệt `đã công bố`, `đã chạy lại`, `đã kiểm định tại Việt Nam`, `giả thuyết` và `dự toán`.
 - Không sử dụng ảnh, dữ liệu hoặc tài liệu không rõ quyền cấp phép vào sản phẩm thương mại.
 - Giữ nguyên tên tác giả, LICENSE và DOI của nghiên cứu gốc.
+
+## 5. Đầu mối nghiên cứu can thiệp và chẩn đoán
+Xem [chuyên đề 07](07-phan-loai-thuy-am.md). Các tuyên bố thương mại, bằng sáng chế và nghiên cứu được người dùng cung cấp chưa được xác minh độc lập.
